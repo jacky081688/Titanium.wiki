@@ -57,9 +57,9 @@ All Titanium cameras are fully integrated with:
 
 - [🧠 Key Technologies](Key-Technologies)
 - [📦 Products](Products)
-🖥 Software  
-├── ENS Ti (ENS Ti)  
-├── NVMS (NVMS)  
+- [🖥 Software](Software)
+  - [📱 ENS Ti](ENS-Ti)
+  - [🖥 NVMS](NVMS)
 - [🧩 Solutions](Solutions)
 - [❓ FAQs](FAQs)
 - [📚 Resources](Resources)
