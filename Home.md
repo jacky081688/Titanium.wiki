@@ -14,11 +14,11 @@ Titanium is ENS’s premium AI camera series, designed for high-performance vide
 
 ---
 
-## 📁 Wiki Contents
+## 🗂 Titanium Wiki Sections
 
-- [📦 Product List](Product-List)
-- [🎯 Sales Talking Points](Sales-Talking-Points)
-- [🧪 Demo SOP & Branch Guidelines](Demo-SOP)
-- [📢 Monthly Promotions & Incentives](Promotions)
-- [📚 Training Materials & Decks](Training-Resources)
-- [💡 FAQ & Troubleshooting](FAQ)
+- [📦 Product](Product)
+- [🧩 Solution](Solution)
+- [🛠 Support](Support)
+- [❓ FAQ](FAQ)
+- [📚 Resource](Resource)
+- [🏢 About Us](About-Us)
