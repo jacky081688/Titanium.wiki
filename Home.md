@@ -56,10 +56,11 @@ All Titanium cameras are fully integrated with:
 ## 🗂 Titanium Wiki Navigation
 
 - [📘 What is Titanium?](Home)
-- [📦 Product](Product)
+- [🧠 Key Technologies](Key-Technologies)
+- [📦 Products](Products)
 - [🖥 Software](Software)
-- [🧩 Solution](Solution)
-- [❓ FAQ](FAQ)
-- [📚 Resource](Resource)
+- [🧩 Solutions](Solutions)
+- [❓ FAQs](FAQs)
+- [📚 Resources](Resources)
 - [🏢 About Us](About-Us)
 
