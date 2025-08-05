@@ -19,6 +19,6 @@ Titanium is ENS’s premium AI camera series, designed for high-performance vide
 - [📦 Product](Product)
 - [🧩 Solution](Solution)
 - [🛠 Support](Support)
-- [❓ FAQ](FAQ)
 - [📚 Resource](Resource)
+- [❓ FAQ](FAQ)
 - [🏢 About Us](About-Us)
